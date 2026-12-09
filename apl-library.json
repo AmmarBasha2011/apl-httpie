@@ -1,20 +1,20 @@
 {
-  "name": "httpie",
-  "package": "httpie",
-  "version": "1.0.0",
-  "title": "مكتبة httpie — مكتبة httpie للغة APL للغة APL",
-  "description": "مكتبة httpie للغة APL. كلمات عربية للغة APL تلف حزمة httpie.",
-  "entry": "httpie_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "httpie"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "httpie"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-httpie"
+ "name": "httpie",
+ "package": "httpie",
+ "version": "1.0.0",
+ "title": "مكتبة httpie للغة APL",
+ "description": "مكتبة httpie للغة APL. كلمات عربية للغة APL تلف حزمة httpie.",
+ "entry": "httpie_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "httpie"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "httpie"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-httpie"
 }

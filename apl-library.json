@@ -3,7 +3,7 @@
  "package": "httpie",
  "version": "1.0.0",
  "title": "مكتبة httpie للغة APL",
- "description": "مكتبة httpie للغة APL. كلمات عربية للغة APL تلف حزمة httpie.",
+ "description": "عميل HTTP من سطر الأوامر بأسماء عربية: إعدادات الجلسات ومعالجة بياناتها.",
  "entry": "httpie_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
